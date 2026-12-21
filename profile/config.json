@@ -1,0 +1,132 @@
+{
+  "username": "phiphaicc",
+  "headerName": "DUC DUY",
+  "fullName": "Đức Duy",
+  "role": "Creative Web, HTML5 Game & Android Tinkerer",
+  "location": "Vietnam",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "crop": {
+      "left": 0.345,
+      "top": 0.13,
+      "width": 0.365,
+      "height": 0.295
+    },
+    "bgLumaThreshold": 178
+  },
+  "about": [
+    {
+      "message": "feat: building animated SVG cards & custom video edit tools",
+      "date": "2026-12"
+    },
+    {
+      "message": "learn: SVG keyframes, Android APK modding & kernel tweaks",
+      "date": "2026-12"
+    },
+    {
+      "message": "ship: 2D Pixel PvP shooter & 11A1 interactive Noel 3D web app",
+      "date": "2026-12"
+    },
+    {
+      "message": "init: started coding web projects & HTML5 games on GitHub",
+      "date": "2024-01"
+    }
+  ],
+  "stack": [
+    { "name": "HTML5", "slug": "html5" },
+    { "name": "CSS3", "slug": "css" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "Three.js", "slug": "threedotjs" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Python", "slug": "python" },
+    { "name": "Android", "slug": "android" },
+    { "name": "Kotlin", "slug": "kotlin" },
+    { "name": "FFmpeg", "slug": "ffmpeg" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" },
+    { "name": "Linux", "slug": "linux" },
+    { "name": "Tailwind", "slug": "tailwindcss" },
+    { "name": "Canvas 2D", "slug": "canvas" },
+    { "name": "SVG", "slug": "svg" },
+    { "name": "Actions", "slug": "githubactions" }
+  ],
+  "projects": [
+    {
+      "name": "Noel",
+      "url": "https://github.com/phiphaicc/Noel",
+      "description": "Interactive 3D particle Christmas tree & Class 11A1 photo memory gift web app.",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "tags": ["Three.js", "WebAudio", "Interactive"]
+    },
+    {
+      "name": "PvP Pixel Arena",
+      "url": "https://phiphaicc.github.io/Noel/pvp2d.html",
+      "description": "Top-down 2D pixel shooter with Boss waves, Katana skills, bot AI & mobile dual-stick aim.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["HTML5", "Pixel 2D", "PvP"]
+    },
+    {
+      "name": "Arena 3D WebGL",
+      "url": "https://phiphaicc.github.io/Noel/pvp.html",
+      "description": "3D browser shooter featuring AWM one-tap, dash skills, covers & team survival.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["3D Web", "Shooter", "Mobile UI"]
+    },
+    {
+      "name": "Booster Z10x",
+      "url": "https://github.com/phiphaicc",
+      "description": "iQOO Z10x WebUI & Android companion utility tuned cleanly without breaking Play Integrity.",
+      "language": "Android",
+      "languageColor": "#3DDC84",
+      "tags": ["APK", "WebUI", "iQOO Z10x"]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "handle": "@phiphaicc",
+      "url": "https://github.com/phiphaicc",
+      "slug": "github"
+    },
+    {
+      "name": "Noel Live",
+      "handle": "phiphaicc.github.io",
+      "url": "https://phiphaicc.github.io/Noel/",
+      "slug": "googlechrome"
+    },
+    {
+      "name": "PvP 2D",
+      "handle": "Play Pixel Arena",
+      "url": "https://phiphaicc.github.io/Noel/pvp2d.html",
+      "slug": "gamepad"
+    },
+    {
+      "name": "Noel Repo",
+      "handle": "phiphaicc/Noel",
+      "url": "https://github.com/phiphaicc/Noel",
+      "slug": "git"
+    }
+  ],
+  "theme": {
+    "accent": "blue",
+    "light": {
+      "card": "#F4F8FD",
+      "border": "#D5E2F4",
+      "text": "#0F172A",
+      "muted": "#546883",
+      "squares": ["#E6EFFA", "#BBD4FA", "#6FA5F7", "#2563EB", "#1D4ED8"],
+      "faceShades": ["#EFF5FC", "#D4E4FB", "#9AC1F9", "#5C96F4", "#2563EB", "#1A46B8", "#0E286E"]
+    },
+    "dark": {
+      "card": "#0B111C",
+      "border": "#1E2C42",
+      "text": "#F1F6FE",
+      "muted": "#8EA4C4",
+      "squares": ["#152033", "#1A3766", "#1D4ED8", "#3B82F6", "#60A5FA"],
+      "faceShades": ["#101B2E", "#172E54", "#1E468C", "#2563EB", "#4B8BF5", "#7DB2FA", "#C4DDFE"]
+    }
+  }
+}
