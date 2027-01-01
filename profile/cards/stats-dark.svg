@@ -34,7 +34,7 @@ text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;}
       <text x="429" y="306" font-size="13" font-weight="700" fill="#8EA4C4" text-anchor="middle">Stars</text>
     
       <rect class="blk" style="animation-delay:0.71s" x="510" y="256" width="62" height="18" rx="4" fill="#1A3766"/><rect class="blk" style="animation-delay:0.77s" x="510" y="234" width="62" height="18" rx="4" fill="#1A3766"/><rect class="blk" style="animation-delay:0.83s" x="510" y="212" width="62" height="18" rx="4" fill="#1A3766"/>
-      <text class="cnt" style="animation-delay:1.04s" x="541" y="202" font-size="16" font-weight="700" fill="#F1F6FE" text-anchor="middle">2</text>
+      <text class="cnt" style="animation-delay:1.04s" x="541" y="202" font-size="16" font-weight="700" fill="#F1F6FE" text-anchor="middle">3</text>
       <text x="541" y="306" font-size="13" font-weight="700" fill="#8EA4C4" text-anchor="middle">Repos</text>
     
   
